@@ -1,0 +1,15 @@
+{
+  "image": "templates/template1.png",
+  "fields": [
+    ":RECIPE_ID",
+    ":RECIPE_NAME",
+    ":DEVICE_NUM",
+    ":RECORD_NUM",
+    ":RECORD_NAME",
+    ":UPDATE",
+    ":DEV_COMMENT_ITEM",
+    ":DEV_TYPE_ITEM",
+    ":DISP_TYPE_ITEM",
+    ":DEV_SIZE_ITEM"
+  ]
+}

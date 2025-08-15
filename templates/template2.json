@@ -1,0 +1,8 @@
+{
+  "image": "templates/template2.png",
+  "fields": [
+    ":test",
+    "test2",
+    ":RECIPE_NAME"
+  ]
+}
